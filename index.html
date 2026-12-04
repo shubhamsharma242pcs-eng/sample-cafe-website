@@ -8,17 +8,212 @@
 </head>
 <body>
     <header>
-        <nav>
-            <a href="#home">Brew Bliss</a>
+       <nav>
+    <a href="index.html">Brew Bliss</a>
 
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#menu">Menu</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+    <button class="hamburger" id="hamburger"
+        type="button" aria-label="Toggle navigation"
+        aria-expanded="false" aria-controls="nav-links">
+        &#9776;
+    </button>
+
+    <ul id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
     </header>
+
+    <main>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Welcome to Brew Bliss</h1>
+            <p>Your perfect cup of coffee awaits.</p>
+            <a href="menu.html" class="hero-btn">Explore Our Menu</a>
+        </div>
+    </section>
+
+
+
+   <section class="menu" id="menu">
+        <h2>Our Signature Brews</h2>
+        <p>Discover our finest coffee, crafted to perfection</p>
+
+        <div class="menu-grid">
+
+
+             <div class="menu-card">
+                <img src="images/espresso.jpg" alt="Espresso">
+                <h3>Espresso</h3>
+                <p>Bold and rich coffee with an intense flavour</p>
+                <span>Rs. 120</span>
+            </div>
+
+             <div class="menu-card">
+                <img src="images/Americano.jpg" alt="Americano">
+                <h3>Americano</h3>
+                <p>Rich espresso blended with hot water for a smooth, bold taste</p>
+                <span>Rs. 180</span>
+            </div>
+
+        
+            <div class="menu-card">
+                <img src="images/cappuccino.jpg" alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <p>Rich and creamy coffee</p>
+                <span>Rs. 250</span>
+            </div>
+
+             <div class="menu-card">
+                <img src="images/Latte.jpg" alt="Latte">
+                <h3>Latte</h3>
+                <p>Smooth espresso blended with steamed milk and a delicate layer of foam</p>
+                <span>Rs. 280</span>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/iced-americano.jpg" alt="Iced Americano">
+                <h3>Iced Americano</h3>
+                <p>Bold espresso served over ice for a refreshing taste.</p>
+                <span>Rs. 220</span>
+            </div>
+
+
+             <div class="menu-card">
+               <img src="images/iced-cappuccino.jpg" alt="Iced Cappuccino">
+               <h3>Iced Cappuccino</h3>
+               <p>Chilled espresso with creamy milk and a layer of foam.</p>
+               <span>Rs. 300</span>
+            </div>
+
+
+        </div>
+
+        <a href="menu.html" class="menu-btn">View Full Menu</a>
+
+   </section> 
+
+   <section class="coffee-banner">
+    <div class="banner-content">
+        <h2>Crafted with Passion.</h2>
+        <p>Every bean has a story. Every cup has a soul.</p>
+    </div>
+</section>
+
+
+ <section class="about" id="about">
+    <div class="about-container">
+
+        <div class="about-image">
+            <img src="images/about.jpg" alt="Brew Bliss cafe interior">
+        </div>
+
+        <div class="about-content">
+
+            <span class="about-label">OUR STORY</span>
+
+            <h2>More Than Just Coffee.</h2>
+
+            <div class="about-line"></div>
+
+            <p>At Brew Bliss, we believe that great coffee brings people together.</p>
+
+            <p>From carefully crafted coffee to delicious bites, we create a warm and welcoming space where every moment feels special.</p>
+
+            <p>Whether you're catching up with friends or enjoying a quiet moment alone, there's always a place for you here.</p>
+
+            <p class="about-quote">Every cup, a little moment of bliss.</p>
+
+        </div>
+
+    </div>
+</section>
+
+
+<section class="contact" id="contact">
+
+    <h2>Get in Touch</h2>
+    <p>We would love to hear from you.</p>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <h3>Visit Us</h3>
+            <p>Kathmandu, Nepal</p>
+
+            <h3>Opening Hours</h3>
+            <p>Monday - Sunday</p>
+            <p>8:00 AM - 9:00 PM</p>
+
+            <h3>Email</h3>
+            <p>hello@brewbliss.example</p>
+        </div>
+
+        <form class="contact-form">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name"
+                placeholder="Enter your name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+                placeholder="Enter your email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message"
+                placeholder="Write your message"
+                rows="5" required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+</main>
+
+
+
+
+
+
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h2>Brew Bliss</h2>
+            <p>Every cup, a little moment of bliss.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-hours">
+            <h3>Opening Hours</h3>
+            <p>Monday - Sunday</p>
+            <p>8:00 AM - 9:00 PM</p>
+            <p>Kathmandu, Nepal</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Brew Bliss. All rights reserved.</p>
+    </div>
+
+</footer>
     <script src="js/script.js"></script>
     
 </body>
