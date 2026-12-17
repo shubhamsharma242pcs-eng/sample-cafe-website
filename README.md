@@ -1,45 +1,64 @@
-Brew Bliss – Cafe Website
 
-Project Overview
+# Brew Bliss - Cafe Website
 
-Brew Bliss is a responsive cafe website developed as part of my Week 1 internship task at ZilFox Technologies Pvt. Ltd. The website introduces the cafe, displays its menu and provides contact information.
+Brew Bliss is a responsive cafe website developed as part of my internship at ZilFox Technologies Pvt. Ltd.
 
-Technologies Used
+## Features
 
-HTML5
-CSS3
-JavaScript
-Git and GitHub
-Visual Studio Code
+- Four separate pages: Home, Menu, About and Contact.
+- AI-generated introductory coffee video.
+- Responsive mobile, tablet and desktop layouts.
+- 14 coffee varieties categorised into hot and cold coffee.
+- Expandable coffee details, including ingredients, preparation, taste, strength and allergens.
+- Food menu with prices in Nepalese Rupees.
+- Mobile hamburger navigation.
+- Active navigation links.
+- Contact form validation and client-side success message without page reload.
+- Compressed images and video for improved performance.
+- Lazy loading, favicon and SEO meta descriptions.
 
-How to Run
+## Technologies Used
 
-Clone or download the repository.
-Open the project folder in Visual Studio Code.
-Open index.html using Live Server or a web browser.
+- HTML5
+- CSS3
+- JavaScript
+- Google Flow
+- Git and GitHub
+- Visual Studio Code
 
-Features
+## Project Structure
 
-Responsive navigation bar
-Mobile hamburger menu
-Hero section
-Menu preview
-About Us section
-Contact form with HTML validation
-Footer with navigation links
+- index.html - Homepage
+- menu.html - Complete coffee and food menu
+- about.html - Cafe story
+- contact.html - Contact information and form
+- css/ - Website styling
+- js/ - Navigation, menu rendering and form functionality
+- images/ - Website images and favicon
+- videos/ - Introductory video
+- screenshots/ - Responsive website screenshots
 
-What I Learned
+## How to Run
 
-Creating webpages using semantic HTML.
-Styling websites using CSS.
-Using Flexbox and Grid for layouts.
-Implementing mobile-first responsive design.
-Using CSS variables for consistent styling.
-Adding interactivity using JavaScript.
-Managing a project using Git and GitHub.
+1. Clone the repository.
+2. Open the project folder in VS Code.
+3. Open index.html using the Live Server extension.
 
-Future Improvements
+## Responsive Screenshots
 
-Add category filtering to the menu.
-Connect the contact form to a backend.
-Further optimize images and website performance.
+### Desktop
+![Desktop](screenshots/home-desktop.jpg)
+
+### Tablet
+![Tablet](screenshots/home-tablet.jpg)
+
+### Mobile
+![Mobile](screenshots/home-mobile.jpg)
+
+## Development
+
+The project revisions are maintained in the development branch.
+
+## Note
+
+Brew Bliss is a fictional cafe website created for educational purposes. The contact form demonstrates client-side functionality and does not send actual emails.
