@@ -255,7 +255,7 @@ nav ul.active {
     display: block;
 }
 
-.about-content h2 {
+.about-content h1, .about-content h2 {
     font-size: 30px;
     color: var(--primary-color);
     margin: 15px 0;
@@ -541,7 +541,7 @@ nav ul.active {
         height: 400px;
     }
 
-    .about-content h2 {
+    .about-content h1, .about-content h2 {
         font-size: 42px;
     }
 
@@ -550,5 +550,133 @@ nav ul.active {
         justify-content: space-between;
         gap: 40px;
         text-align: left;
+    }
+}
+
+
+
+
+
+nav a.active {
+    color: var(--accent-color);
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 5px;
+}
+
+
+
+/* Contact Page */
+
+.contact h1 {
+    font-size: 36px;
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#form-message {
+    color: green;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* Full Menu Page */
+
+.menu h1 {
+    font-size: 36px;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.menu .category-title {
+    margin-top: 50px;
+    font-size: 28px;
+}
+
+.coffee-details {
+    margin-top: 15px;
+}
+
+.coffee-details summary {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.coffee-details summary::-webkit-details-marker {
+    display: none;
+}
+
+.details-content {
+    text-align: left;
+    padding: 15px 0 0;
+}
+
+.details-content p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.menu-grid {
+    align-items: start;
+}
+
+
+
+
+/* Homepage Hero Video */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.hero-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: -1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+
+
+/* Homepage Coffee Grid */
+
+.home-menu-grid {
+    grid-template-columns: 1fr;
+    align-items: stretch;
+}
+
+@media (min-width: 768px) {
+    .home-menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .home-menu-grid {
+        grid-template-columns: repeat(4, 1fr);
     }
 }

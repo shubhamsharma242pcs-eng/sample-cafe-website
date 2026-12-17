@@ -3,9 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Brew Bliss | Cafe & Coffee</title>
+
+    <title>Brew Bliss | Cafe & Coffee in Kathmandu</title>
+
+    <meta name="description" content="Discover Brew Bliss, a cosy cafe in Kathmandu offering freshly brewed coffee, refreshing iced drinks and delicious snacks.">
+
     <link rel="stylesheet" href="css/style.css">
-</head>
+
+   <link rel="icon" type="image/svg+xml" href="images/favicon.svg?v=2">
 <body>
     <header>
        <nav>
@@ -17,17 +22,21 @@
         &#9776;
     </button>
 
-    <ul id="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#menu">Menu</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
+   <ul id="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+</ul>
 </nav>
     </header>
 
     <main>
     <section class="hero" id="home">
+        <video class="hero-video" autoplay muted loop playsinline
+    poster="images/hero.jpg">
+    <source src="videos/hero-video.mp4" type="video/mp4">
+</video>
         <div class="hero-content">
             <h1>Welcome to Brew Bliss</h1>
             <p>Your perfect cup of coffee awaits.</p>
@@ -41,52 +50,40 @@
         <h2>Our Signature Brews</h2>
         <p>Discover our finest coffee, crafted to perfection</p>
 
-        <div class="menu-grid">
+        <div class="menu-grid home-menu-grid">
 
 
              <div class="menu-card">
-                <img src="images/espresso.jpg" alt="Espresso">
+                <img src="images/espresso.jpg" alt="Espresso" loading="lazy">
                 <h3>Espresso</h3>
                 <p>Bold and rich coffee with an intense flavour</p>
                 <span>Rs. 120</span>
             </div>
 
-             <div class="menu-card">
-                <img src="images/Americano.jpg" alt="Americano">
-                <h3>Americano</h3>
-                <p>Rich espresso blended with hot water for a smooth, bold taste</p>
-                <span>Rs. 180</span>
-            </div>
-
-        
+            
             <div class="menu-card">
-                <img src="images/cappuccino.jpg" alt="Cappuccino">
+                <img src="images/cappuccino.jpg" alt="Cappuccino" loading="lazy">
                 <h3>Cappuccino</h3>
                 <p>Rich and creamy coffee</p>
                 <span>Rs. 250</span>
             </div>
 
+            
              <div class="menu-card">
-                <img src="images/Latte.jpg" alt="Latte">
+                <img src="images/Latte.jpg" alt="Latte" loading="lazy">
                 <h3>Latte</h3>
                 <p>Smooth espresso blended with steamed milk and a delicate layer of foam</p>
                 <span>Rs. 280</span>
             </div>
 
+
             <div class="menu-card">
-                <img src="images/iced-americano.jpg" alt="Iced Americano">
+                <img src="images/iced-americano.jpg" alt="Iced Americano" loading="lazy">
                 <h3>Iced Americano</h3>
                 <p>Bold espresso served over ice for a refreshing taste.</p>
                 <span>Rs. 220</span>
             </div>
 
-
-             <div class="menu-card">
-               <img src="images/iced-cappuccino.jpg" alt="Iced Cappuccino">
-               <h3>Iced Cappuccino</h3>
-               <p>Chilled espresso with creamy milk and a layer of foam.</p>
-               <span>Rs. 300</span>
-            </div>
 
 
         </div>
@@ -110,34 +107,13 @@
             <img src="images/about.jpg" alt="Brew Bliss cafe interior">
         </div>
 
-        <div class="about-content">
-
-            <span class="about-label">OUR STORY</span>
-
-            <h2>More Than Just Coffee.</h2>
-
-            <div class="about-line"></div>
-
-            <p>At Brew Bliss, we believe that great coffee brings people together.</p>
-
-            <p>From carefully crafted coffee to delicious bites, we create a warm and welcoming space where every moment feels special.</p>
-
-            <p>Whether you're catching up with friends or enjoying a quiet moment alone, there's always a place for you here.</p>
-
-            <p class="about-quote">Every cup, a little moment of bliss.</p>
-
-        </div>
+</div>
+        
 
     </div>
 </section>
 
 
-<section class="contact" id="contact">
-
-    <h2>Get in Touch</h2>
-    <p>We would love to hear from you.</p>
-
-    <div class="contact-container">
 
         <div class="contact-info">
             <h3>Visit Us</h3>
@@ -196,8 +172,8 @@
 
             <a href="index.html">Home</a>
             <a href="menu.html">Menu</a>
-            <a href="#about">About Us</a>
-            <a href="#contact">Contact</a>
+            <a href="#about.html">About Us</a>
+            <a href="#contact.html">Contact</a>
         </div>
 
         <div class="footer-hours">

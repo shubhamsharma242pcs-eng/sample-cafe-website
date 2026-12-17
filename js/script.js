@@ -19,3 +19,19 @@ links.forEach(function (link) {
         hamburger.setAttribute("aria-expanded", "false");
     });
 });
+
+
+// Contact form submission
+
+const contactForm = document.getElementById("contact-form");
+
+if (contactForm) {
+    contactForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        document.getElementById("form-message").textContent =
+            "Thank you! Your form has been completed successfully.";
+
+        contactForm.reset();
+    });
+}
